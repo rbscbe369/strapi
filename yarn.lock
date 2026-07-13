@@ -9363,7 +9363,7 @@ __metadata:
     koa-compress: "npm:5.1.1"
     koa-favicon: "npm:2.1.0"
     koa-helmet: "npm:7.1.0"
-    koa-ip: "npm:^2.1.3"
+    koa-ip: "npm:^2.1.4"
     koa-session: "npm:7.0.2"
     koa-static: "npm:5.0.0"
     lodash: "npm:4.18.1"
@@ -16124,6 +16124,18 @@ __metadata:
   languageName: node
   linkType: hard
 
+"debug@npm:4.4.3, debug@npm:^4.3.7, debug@npm:^4.4.0, debug@npm:^4.4.1, debug@npm:^4.4.3":
+  version: 4.4.3
+  resolution: "debug@npm:4.4.3"
+  dependencies:
+    ms: "npm:^2.1.3"
+  peerDependenciesMeta:
+    supports-color:
+      optional: true
+  checksum: 10c0/d79136ec6c83ecbefd0f6a5593da6a9c91ec4d7ddc4b54c883d6e71ec9accb5f67a1a5e96d00a328196b5b5c86d365e98d8a3a70856aaf16b4e7b1985e67f5a6
+  languageName: node
+  linkType: hard
+
 "debug@npm:^3.1.0, debug@npm:^3.2.7":
   version: 3.2.7
   resolution: "debug@npm:3.2.7"
@@ -16142,18 +16154,6 @@ __metadata:
     supports-color:
       optional: true
   checksum: 10c0/db94f1a182bf886f57b4755f85b3a74c39b5114b9377b7ab375dc2cfa3454f09490cc6c30f829df3fc8042bc8b8995f6567ce5cd96f3bc3688bd24027197d9de
-  languageName: node
-  linkType: hard
-
-"debug@npm:^4.3.7, debug@npm:^4.4.0, debug@npm:^4.4.1, debug@npm:^4.4.3":
-  version: 4.4.3
-  resolution: "debug@npm:4.4.3"
-  dependencies:
-    ms: "npm:^2.1.3"
-  peerDependenciesMeta:
-    supports-color:
-      optional: true
-  checksum: 10c0/d79136ec6c83ecbefd0f6a5593da6a9c91ec4d7ddc4b54c883d6e71ec9accb5f67a1a5e96d00a328196b5b5c86d365e98d8a3a70856aaf16b4e7b1985e67f5a6
   languageName: node
   linkType: hard
 
@@ -22759,14 +22759,14 @@ __metadata:
   languageName: node
   linkType: hard
 
-"koa-ip@npm:^2.1.3":
-  version: 2.1.3
-  resolution: "koa-ip@npm:2.1.3"
+"koa-ip@npm:^2.1.4":
+  version: 2.1.4
+  resolution: "koa-ip@npm:2.1.4"
   dependencies:
-    debug: "npm:4.3.4"
+    debug: "npm:4.4.3"
     lodash.isplainobject: "npm:4.0.6"
     request-ip: "npm:3.3.0"
-  checksum: 10c0/1a996b9555fd09ce581dbfd902e618b6776443787b6cf24323c1e9edb0faa0f85537b68c8e993806dcfd8fb307ddd185005d97f904e51495bebfa4eab6ca57a6
+  checksum: 10c0/084c3498fb82e74c41728f2c8eabd717a160953236d3a17679b87ea2500f2e2699fc1f569078aafad14d15a0ca6c6ac8ce33921bad9a02e5e70ef53c02723703
   languageName: node
   linkType: hard
 
